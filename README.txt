@@ -30,3 +30,4 @@ bloque.txt: Un cuadrado que se queda quieto .
 oscilador.txt: La barrita que gira.
 
 mixto.txt: Una mezcla de todo para ver cómo funcionan las celdas enfermas y las latentes.
+Agustin Giano 47677310.
